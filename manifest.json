@@ -1,0 +1,10 @@
+{
+  "id": "bullet-first",
+  "name": "Bullet First",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Start every new empty note with a list bullet, so you can write in outline form right away.",
+  "author": "otakumesi",
+  "authorUrl": "https://github.com/otakumesi",
+  "isDesktopOnly": false
+}
